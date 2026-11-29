@@ -47,31 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 674 · **Forks**: 179 · **Open issues**: 698 · **Contributors**: 104
+- **Stars**: 673 · **Forks**: 180 · **Open issues**: 698 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 636 · **Open PRs**: 4 · **Closed issues**: 555 · **Open issues**: 143 · **Commits**: 1852
+- **Releases**: 52 · **Merged PRs**: 636 · **Open PRs**: 5 · **Closed issues**: 555 · **Open issues**: 143 · **Commits**: 1852
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 29 | 2 | 8 | 8 | 29 |
-| last60d | 2026-09-29 | 0 | 35 | 2 | 18 | 10 | 33 |
-| 90d | 2026-08-30 | 0 | 35 | 2 | 18 | 10 | 33 |
-| last180d | 2026-06-01 | 0 | 35 | 2 | 18 | 10 | 33 |
-| 360d | 2025-12-03 | 0 | 35 | 2 | 18 | 13 | 33 |
-| last720d | 2024-12-08 | 1 | 47 | 2 | 27 | 21 | 45 |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/asciidoctorj). **7** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.0.1` | ✅ latest |
-| Nix unstable | `3.0.1` | ✅ latest |
+| 30d | 2026-10-30 | 0 | 29 | 3 | 8 | 8 | 0 |
+| last60d | 2026-09-30 | 0 | 35 | 3 | 18 | 10 | 0 |
+| 90d | 2026-08-31 | 0 | 35 | 3 | 18 | 10 | 0 |
+| last180d | 2026-06-02 | 0 | 35 | 3 | 18 | 10 | 0 |
+| 360d | 2025-12-04 | 0 | 35 | 3 | 18 | 13 | 0 |
+| last720d | 2024-12-09 | 1 | 47 | 3 | 27 | 21 | 45 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:03:09Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:30:03Z._
