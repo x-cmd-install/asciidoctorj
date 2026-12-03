@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.0.1"
   latestRelease: "v3.0.1"
   latestPrerelease: "v3.0.0-beta.1"
-  collectedAt: 2026-12-01T18:42:46Z
+  collectedAt: 2026-12-03T00:05:42Z
 timeline:
   created: 2013-03-18
   lastCommit: 2026-12-01
@@ -16,12 +16,12 @@ timeline:
   lastPrerelease: 2024-08-11
 popularity:
   star: 673
-  watcher: 28
+  watcher: 27
   fork: 180
   release: 52
   contributor: 105
-  pullRequest: 698
-  issue: 698
+  pullRequest: 703
+  issue: 700
 language:
   Java: 5151672
   Ruby: 82369
@@ -40,63 +40,63 @@ language:
 totalBytes: 5296442
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 0
     mergedPR: 37
-    openPR: 5
+    openPR: 10
     closedIssue: 8
-    openIssue: 8
+    openIssue: 10
     commit: 31
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 0
     mergedPR: 43
-    openPR: 5
+    openPR: 10
     closedIssue: 18
-    openIssue: 10
+    openIssue: 12
     commit: 38
   last90d:
-    since: 2026-09-02
+    since: 2026-09-04
     release: 0
     mergedPR: 43
-    openPR: 5
+    openPR: 10
     closedIssue: 18
-    openIssue: 10
+    openIssue: 12
     commit: 38
   last180d:
-    since: 2026-06-04
+    since: 2026-06-06
     release: 0
     mergedPR: 43
-    openPR: 5
+    openPR: 10
     closedIssue: 18
-    openIssue: 10
+    openIssue: 12
     commit: 38
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 0
     mergedPR: 43
-    openPR: 5
+    openPR: 10
     closedIssue: 18
-    openIssue: 13
+    openIssue: 15
     commit: 38
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 1
     mergedPR: 55
-    openPR: 5
+    openPR: 10
     closedIssue: 27
-    openIssue: 21
+    openIssue: 23
     commit: 50
 total:
   release: 52
   mergedPR: 644
-  openPR: 6
+  openPR: 11
   closedIssue: 555
-  openIssue: 143
+  openIssue: 145
   commit: 1857
 ---
 path: /home/runner/.x-repo/github.com/asciidoctor/asciidoctorj
-collectedAt: 2026-12-01T18:42:48Z
+collectedAt: 2026-12-03T00:05:45Z
 loc:
   Java:
     code: 99032
