@@ -14,12 +14,12 @@ x install asciidoctorj
 
 ## Code insight
 
-Total: **109,709** lines of code across **960** files in the top 5 languages.
+Total: **109,683** lines of code across **961** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 99,032 | 11,484 | 16,354 | 676 |
-| AsciiDoc | 6,619 | 184 | 1,949 | 258 |
+| Java | 98,993 | 11,478 | 16,343 | 676 |
+| AsciiDoc | 6,632 | 184 | 1,953 | 259 |
 | Ruby | 2,524 | 84 | 70 | 16 |
 | Css | 648 | 15 | 30 | 5 |
 | Json | 316 | 0 | 0 | 5 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.0.1` (2025-11-07)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 644 · **Open PRs**: 11 · **Closed issues**: 555 · **Open issues**: 145 · **Commits**: 1857
+- **Releases**: 52 · **Merged PRs**: 646 · **Open PRs**: 9 · **Closed issues**: 555 · **Open issues**: 145 · **Commits**: 1858
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 37 | 10 | 8 | 10 | 31 |
-| last60d | 2026-10-04 | 0 | 43 | 10 | 18 | 12 | 38 |
-| 90d | 2026-09-04 | 0 | 43 | 10 | 18 | 12 | 38 |
-| last180d | 2026-06-06 | 0 | 43 | 10 | 18 | 12 | 38 |
-| 360d | 2025-12-08 | 0 | 43 | 10 | 18 | 15 | 38 |
-| last720d | 2024-12-13 | 1 | 55 | 10 | 27 | 23 | 50 |
+| 30d | 2026-11-04 | 0 | 39 | 8 | 8 | 10 | 32 |
+| last60d | 2026-10-05 | 0 | 45 | 8 | 18 | 12 | 39 |
+| 90d | 2026-09-05 | 0 | 45 | 8 | 18 | 12 | 39 |
+| last180d | 2026-06-07 | 0 | 45 | 8 | 18 | 12 | 39 |
+| 360d | 2025-12-09 | 0 | 45 | 8 | 18 | 15 | 39 |
+| last720d | 2024-12-14 | 1 | 57 | 8 | 27 | 23 | 51 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:06:11Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:20:42Z._
