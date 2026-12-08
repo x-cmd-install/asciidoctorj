@@ -14,12 +14,12 @@ x install asciidoctorj
 
 ## Code insight
 
-Total: **109,800** lines of code across **963** files in the top 5 languages.
+Total: **109,592** lines of code across **963** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Java | 99,039 | 11,540 | 16,378 | 677 |
-| AsciiDoc | 6,703 | 184 | 1,967 | 260 |
+| AsciiDoc | 6,495 | 180 | 1,932 | 260 |
 | Ruby | 2,524 | 84 | 70 | 16 |
 | Css | 648 | 15 | 30 | 5 |
 | Json | 316 | 0 | 0 | 5 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.0.1` (2025-11-07)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 
 ## Popularity
 
-- **Stars**: 673 · **Forks**: 180 · **Open issues**: 701 · **Contributors**: 105
+- **Stars**: 673 · **Forks**: 181 · **Open issues**: 703 · **Contributors**: 105
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 648 · **Open PRs**: 6 · **Closed issues**: 555 · **Open issues**: 146 · **Commits**: 1859
+- **Releases**: 52 · **Merged PRs**: 649 · **Open PRs**: 8 · **Closed issues**: 556 · **Open issues**: 147 · **Commits**: 1860
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 41 | 5 | 8 | 11 | 0 |
-| last60d | 2026-10-07 | 0 | 47 | 5 | 18 | 13 | 0 |
-| 90d | 2026-09-07 | 0 | 47 | 5 | 18 | 13 | 0 |
-| last180d | 2026-06-09 | 0 | 47 | 5 | 18 | 13 | 0 |
-| 360d | 2025-12-11 | 0 | 47 | 5 | 18 | 16 | 0 |
-| last720d | 2024-12-16 | 1 | 59 | 5 | 27 | 23 | 52 |
+| 30d | 2026-11-08 | 0 | 42 | 7 | 5 | 13 | 33 |
+| last60d | 2026-10-09 | 0 | 48 | 7 | 19 | 14 | 41 |
+| 90d | 2026-09-09 | 0 | 48 | 7 | 19 | 14 | 41 |
+| last180d | 2026-06-11 | 0 | 48 | 7 | 19 | 14 | 41 |
+| 360d | 2025-12-13 | 0 | 48 | 7 | 19 | 17 | 41 |
+| last720d | 2024-12-18 | 1 | 60 | 7 | 28 | 24 | 53 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:54:46Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:01:42Z._
