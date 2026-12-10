@@ -14,7 +14,7 @@ x install asciidoctorj
 
 ## Code insight
 
-Total: **109,629** lines of code across **965** files in the top 5 languages.
+Total: **109,723** lines of code across **965** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.0.1` (2025-11-07)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 673 · **Forks**: 181 · **Open issues**: 703 · **Contributors**: 105
+- **Stars**: 673 · **Forks**: 181 · **Open issues**: 703 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 651 · **Open PRs**: 4 · **Closed issues**: 557 · **Open issues**: 146 · **Commits**: 1862
+- **Releases**: 52 · **Merged PRs**: 657 · **Open PRs**: 1 · **Closed issues**: 558 · **Open issues**: 145 · **Commits**: 1866
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 44 | 3 | 6 | 12 | 35 |
-| last60d | 2026-10-10 | 0 | 50 | 3 | 20 | 13 | 43 |
-| 90d | 2026-09-10 | 0 | 50 | 3 | 20 | 13 | 43 |
-| last180d | 2026-06-12 | 0 | 50 | 3 | 20 | 13 | 43 |
-| 360d | 2025-12-14 | 0 | 50 | 3 | 20 | 16 | 43 |
-| last720d | 2024-12-19 | 1 | 62 | 3 | 29 | 23 | 55 |
+| 30d | 2026-11-10 | 0 | 49 | 0 | 7 | 10 | 39 |
+| last60d | 2026-10-11 | 0 | 56 | 0 | 21 | 12 | 47 |
+| 90d | 2026-09-11 | 0 | 56 | 0 | 21 | 12 | 47 |
+| last180d | 2026-06-13 | 0 | 56 | 0 | 21 | 12 | 47 |
+| 360d | 2025-12-15 | 0 | 56 | 0 | 21 | 15 | 47 |
+| last720d | 2024-12-20 | 1 | 68 | 0 | 30 | 22 | 59 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:35:02Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:03:46Z._
