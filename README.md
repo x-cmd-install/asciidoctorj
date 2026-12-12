@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 673 · **Forks**: 181 · **Open issues**: 703 · **Contributors**: 106
+- **Stars**: 674 · **Forks**: 181 · **Open issues**: 703 · **Contributors**: 106
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 48 | 1 | 5 | 8 | 44 |
-| last60d | 2026-10-12 | 2 | 60 | 1 | 20 | 12 | 52 |
-| 90d | 2026-09-12 | 2 | 60 | 1 | 21 | 12 | 52 |
-| last180d | 2026-06-14 | 2 | 60 | 1 | 21 | 12 | 52 |
-| 360d | 2025-12-16 | 2 | 60 | 1 | 21 | 15 | 52 |
-| last720d | 2024-12-21 | 3 | 72 | 1 | 30 | 22 | 64 |
+| 30d | 2026-11-12 | 2 | 47 | 1 | 4 | 8 | 44 |
+| last60d | 2026-10-13 | 2 | 59 | 1 | 20 | 12 | 52 |
+| 90d | 2026-09-13 | 2 | 60 | 1 | 21 | 12 | 52 |
+| last180d | 2026-06-15 | 2 | 60 | 1 | 21 | 12 | 52 |
+| 360d | 2025-12-17 | 2 | 60 | 1 | 21 | 15 | 52 |
+| last720d | 2024-12-22 | 3 | 72 | 1 | 29 | 22 | 64 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:43:43Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:07:49Z._
