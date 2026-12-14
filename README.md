@@ -14,11 +14,11 @@ x install asciidoctorj
 
 ## Code insight
 
-Total: **109,465** lines of code across **962** files in the top 5 languages.
+Total: **109,401** lines of code across **959** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 99,074 | 11,554 | 16,392 | 679 |
+| Java | 99,010 | 11,544 | 16,376 | 676 |
 | AsciiDoc | 6,200 | 179 | 1,854 | 257 |
 | Ruby | 2,524 | 84 | 70 | 16 |
 | Css | 648 | 15 | 30 | 5 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 674 · **Forks**: 181 · **Open issues**: 703 · **Contributors**: 106
+- **Stars**: 674 · **Forks**: 181 · **Open issues**: 704 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 662 · **Open PRs**: 7 · **Closed issues**: 558 · **Open issues**: 145 · **Commits**: 1872
+- **Releases**: 54 · **Merged PRs**: 665 · **Open PRs**: 4 · **Closed issues**: 560 · **Open issues**: 144 · **Commits**: 1875
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 46 | 6 | 4 | 8 | 27 |
-| last60d | 2026-10-14 | 2 | 60 | 6 | 20 | 12 | 51 |
-| 90d | 2026-09-14 | 2 | 61 | 6 | 21 | 12 | 53 |
-| last180d | 2026-06-16 | 2 | 61 | 6 | 21 | 12 | 53 |
-| 360d | 2025-12-18 | 2 | 61 | 6 | 21 | 15 | 53 |
-| last720d | 2024-12-23 | 3 | 73 | 6 | 29 | 22 | 65 |
+| 30d | 2026-11-14 | 2 | 43 | 3 | 6 | 7 | 30 |
+| last60d | 2026-10-15 | 2 | 63 | 3 | 22 | 11 | 54 |
+| 90d | 2026-09-15 | 2 | 64 | 3 | 23 | 11 | 56 |
+| last180d | 2026-06-17 | 2 | 64 | 3 | 23 | 11 | 56 |
+| 360d | 2025-12-19 | 2 | 64 | 3 | 23 | 14 | 56 |
+| last720d | 2024-12-24 | 3 | 76 | 3 | 31 | 21 | 68 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:54:48Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:14:37Z._
