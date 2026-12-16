@@ -14,12 +14,12 @@ x install asciidoctorj
 
 ## Code insight
 
-Total: **109,475** lines of code across **959** files in the top 5 languages.
+Total: **109,547** lines of code across **959** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Java | 99,010 | 11,544 | 16,376 | 676 |
-| AsciiDoc | 6,274 | 179 | 1,872 | 257 |
+| AsciiDoc | 6,311 | 179 | 1,886 | 257 |
 | Ruby | 2,524 | 84 | 70 | 16 |
 | Css | 648 | 15 | 30 | 5 |
 | Json | 316 | 0 | 0 | 5 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.0` (2026-12-11)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
@@ -51,18 +51,27 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 666 · **Open PRs**: 3 · **Closed issues**: 560 · **Open issues**: 145 · **Commits**: 1878
+- **Releases**: 54 · **Merged PRs**: 667 · **Open PRs**: 3 · **Closed issues**: 560 · **Open issues**: 145 · **Commits**: 1879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 44 | 2 | 5 | 8 | 33 |
-| last60d | 2026-10-16 | 2 | 64 | 2 | 22 | 12 | 57 |
-| 90d | 2026-09-16 | 2 | 65 | 2 | 23 | 12 | 59 |
-| last180d | 2026-06-18 | 2 | 65 | 2 | 23 | 12 | 59 |
-| 360d | 2025-12-20 | 2 | 65 | 2 | 23 | 15 | 59 |
-| last720d | 2024-12-25 | 3 | 77 | 2 | 31 | 22 | 71 |
+| 30d | 2026-11-16 | 2 | 40 | 2 | 5 | 8 | 34 |
+| last60d | 2026-10-17 | 2 | 65 | 2 | 22 | 12 | 58 |
+| 90d | 2026-09-17 | 2 | 66 | 2 | 23 | 12 | 60 |
+| last180d | 2026-06-19 | 2 | 66 | 2 | 23 | 12 | 60 |
+| 360d | 2025-12-21 | 2 | 66 | 2 | 23 | 15 | 60 |
+| last720d | 2024-12-26 | 3 | 78 | 2 | 31 | 22 | 72 |
+
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/asciidoctorj). **4** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.1.0` | ✅ latest |
+| Nix unstable | `3.0.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:17:53Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:06:37Z._
