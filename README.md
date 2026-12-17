@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 40 | 2 | 5 | 8 | 34 |
-| last60d | 2026-10-17 | 2 | 65 | 2 | 22 | 12 | 58 |
-| 90d | 2026-09-17 | 2 | 66 | 2 | 23 | 12 | 60 |
-| last180d | 2026-06-19 | 2 | 66 | 2 | 23 | 12 | 60 |
-| 360d | 2025-12-21 | 2 | 66 | 2 | 23 | 15 | 60 |
-| last720d | 2024-12-26 | 3 | 78 | 2 | 31 | 22 | 72 |
+| 30d | 2026-11-17 | 2 | 37 | 2 | 5 | 7 | 34 |
+| last60d | 2026-10-18 | 2 | 62 | 2 | 18 | 12 | 58 |
+| 90d | 2026-09-18 | 2 | 66 | 2 | 23 | 12 | 60 |
+| last180d | 2026-06-20 | 2 | 66 | 2 | 23 | 12 | 60 |
+| 360d | 2025-12-22 | 2 | 66 | 2 | 23 | 15 | 60 |
+| last720d | 2024-12-27 | 3 | 78 | 2 | 31 | 22 | 72 |
 
 ## Distribution status
 
@@ -82,4 +82,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:06:37Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:06:32Z._
