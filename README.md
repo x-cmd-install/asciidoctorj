@@ -57,21 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 35 | 2 | 3 | 5 | 36 |
-| last60d | 2026-10-20 | 2 | 62 | 2 | 13 | 12 | 60 |
-| 90d | 2026-09-20 | 2 | 67 | 2 | 23 | 12 | 62 |
-| last180d | 2026-06-22 | 2 | 67 | 2 | 23 | 12 | 62 |
-| 360d | 2025-12-24 | 2 | 67 | 2 | 23 | 15 | 62 |
-| last720d | 2024-12-29 | 3 | 78 | 2 | 31 | 22 | 74 |
-
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/asciidoctorj). **4** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.1.0` | ✅ latest |
-| Nix unstable | `3.0.1` | ⚠️ outdated |
+| 30d | 2026-11-20 | 2 | 33 | 2 | 3 | 5 | 36 |
+| last60d | 2026-10-21 | 2 | 62 | 2 | 13 | 12 | 60 |
+| 90d | 2026-09-21 | 2 | 67 | 2 | 23 | 12 | 62 |
+| last180d | 2026-06-23 | 2 | 67 | 2 | 23 | 12 | 62 |
+| 360d | 2025-12-25 | 2 | 67 | 2 | 23 | 15 | 62 |
+| last720d | 2024-12-30 | 3 | 78 | 2 | 31 | 22 | 74 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:57:08Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:03:54Z._
