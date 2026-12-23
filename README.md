@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 674 · **Forks**: 182 · **Open issues**: 705 · **Contributors**: 107
+- **Stars**: 674 · **Forks**: 182 · **Open issues**: 706 · **Contributors**: 107
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 670 · **Open PRs**: 2 · **Closed issues**: 561 · **Open issues**: 144 · **Commits**: 1883
+- **Releases**: 54 · **Merged PRs**: 670 · **Open PRs**: 2 · **Closed issues**: 563 · **Open issues**: 143 · **Commits**: 1883
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 35 | 1 | 3 | 5 | 31 |
-| last60d | 2026-10-23 | 2 | 64 | 1 | 14 | 11 | 60 |
-| 90d | 2026-09-23 | 2 | 69 | 1 | 24 | 11 | 64 |
-| last180d | 2026-06-25 | 2 | 69 | 1 | 24 | 11 | 64 |
-| 360d | 2025-12-27 | 2 | 69 | 1 | 24 | 14 | 64 |
-| last720d | 2025-01-01 | 3 | 80 | 1 | 32 | 21 | 76 |
+| 30d | 2026-11-23 | 2 | 35 | 1 | 3 | 5 | 31 |
+| last60d | 2026-10-24 | 2 | 64 | 1 | 13 | 12 | 60 |
+| 90d | 2026-09-24 | 2 | 69 | 1 | 24 | 12 | 64 |
+| last180d | 2026-06-26 | 2 | 69 | 1 | 24 | 12 | 64 |
+| 360d | 2025-12-28 | 2 | 69 | 1 | 24 | 15 | 64 |
+| last720d | 2025-01-02 | 3 | 80 | 1 | 33 | 21 | 76 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:49:02Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:37:19Z._
