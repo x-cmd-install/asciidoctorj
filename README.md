@@ -47,12 +47,21 @@ Total: **108,861** lines of code across **954** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 26 | 1 | 3 | 5 | 25 |
-| last60d | 2026-10-31 | 2 | 63 | 1 | 13 | 11 | 58 |
-| 90d | 2026-10-01 | 2 | 69 | 1 | 24 | 12 | 64 |
-| last180d | 2026-07-03 | 2 | 69 | 1 | 24 | 12 | 64 |
-| 360d | 2026-01-04 | 2 | 69 | 1 | 24 | 15 | 64 |
-| last720d | 2025-01-09 | 3 | 80 | 1 | 33 | 21 | 75 |
+| 30d | 2026-12-01 | 2 | 23 | 1 | 3 | 5 | 25 |
+| last60d | 2026-11-01 | 2 | 63 | 1 | 13 | 11 | 58 |
+| 90d | 2026-10-02 | 2 | 69 | 1 | 24 | 12 | 64 |
+| last180d | 2026-07-04 | 2 | 69 | 1 | 24 | 12 | 64 |
+| 360d | 2026-01-05 | 2 | 69 | 1 | 24 | 15 | 64 |
+| last720d | 2025-01-10 | 3 | 80 | 1 | 33 | 21 | 75 |
+
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/asciidoctorj). **4** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.1.0` | ✅ latest |
+| Nix unstable | `3.0.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:10:37Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:45Z._
