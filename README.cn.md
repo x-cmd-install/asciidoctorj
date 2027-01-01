@@ -24,6 +24,16 @@ x install asciidoctorj
 | Css | 648 | 15 | 30 | 5 |
 | Json | 316 | 0 | 0 | 5 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.7 / 10**
+
+评分最低的几项:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/asciidoctor/asciidoctorj>
@@ -37,31 +47,22 @@ x install asciidoctorj
 
 ## 流行度
 
-- **Star**: 676 · **Fork**: 182 · **开放 issue**: 706 · **贡献者**: 107
+- **Star**: 676 · **Fork**: 183 · **开放 issue**: 706 · **贡献者**: 107
 
 ## 累计统计
 
-- **发布数**: 54 · **已合并 PR**: 670 · **开放 PR**: 2 · **已关闭 issue**: 563 · **开放 issue**: 143 · **提交数**: 1883
+- **发布数**: 54 · **已合并 PR**: 670 · **开放 PR**: 3 · **已关闭 issue**: 563 · **开放 issue**: 143 · **提交数**: 1883
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 23 | 1 | 3 | 5 | 25 |
-| last60d | 2026-11-01 | 2 | 63 | 1 | 13 | 11 | 58 |
-| 90d | 2026-10-02 | 2 | 69 | 1 | 24 | 12 | 64 |
-| last180d | 2026-07-04 | 2 | 69 | 1 | 24 | 12 | 64 |
-| 360d | 2026-01-05 | 2 | 69 | 1 | 24 | 15 | 64 |
-| last720d | 2025-01-10 | 3 | 80 | 1 | 33 | 21 | 75 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/asciidoctorj) 上共有 **12** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `3.1.0` | ✅ latest |
-| Nix unstable | `3.0.1` | ⚠️ outdated |
+| 30d | 2026-12-02 | 2 | 19 | 2 | 1 | 5 | 25 |
+| last60d | 2026-11-02 | 2 | 63 | 2 | 13 | 11 | 58 |
+| 90d | 2026-10-03 | 2 | 69 | 2 | 24 | 12 | 64 |
+| last180d | 2026-07-05 | 2 | 69 | 2 | 24 | 12 | 64 |
+| 360d | 2026-01-06 | 2 | 69 | 2 | 24 | 15 | 64 |
+| last720d | 2025-01-11 | 3 | 80 | 2 | 33 | 21 | 75 |
 
 ## 改进这些数据
 
@@ -72,4 +73,4 @@ asciidoctorj 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:15:46Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:39:12Z._

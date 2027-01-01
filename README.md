@@ -24,6 +24,16 @@ Total: **108,861** lines of code across **954** files in the top 5 languages.
 | Css | 648 | 15 | 30 | 5 |
 | Json | 316 | 0 | 0 | 5 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.7 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/asciidoctor/asciidoctorj>
@@ -37,31 +47,22 @@ Total: **108,861** lines of code across **954** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 676 · **Forks**: 182 · **Open issues**: 706 · **Contributors**: 107
+- **Stars**: 676 · **Forks**: 183 · **Open issues**: 706 · **Contributors**: 107
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 670 · **Open PRs**: 2 · **Closed issues**: 563 · **Open issues**: 143 · **Commits**: 1883
+- **Releases**: 54 · **Merged PRs**: 670 · **Open PRs**: 3 · **Closed issues**: 563 · **Open issues**: 143 · **Commits**: 1883
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 23 | 1 | 3 | 5 | 25 |
-| last60d | 2026-11-01 | 2 | 63 | 1 | 13 | 11 | 58 |
-| 90d | 2026-10-02 | 2 | 69 | 1 | 24 | 12 | 64 |
-| last180d | 2026-07-04 | 2 | 69 | 1 | 24 | 12 | 64 |
-| 360d | 2026-01-05 | 2 | 69 | 1 | 24 | 15 | 64 |
-| last720d | 2025-01-10 | 3 | 80 | 1 | 33 | 21 | 75 |
-
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/asciidoctorj). **4** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.1.0` | ✅ latest |
-| Nix unstable | `3.0.1` | ⚠️ outdated |
+| 30d | 2026-12-02 | 2 | 19 | 2 | 1 | 5 | 25 |
+| last60d | 2026-11-02 | 2 | 63 | 2 | 13 | 11 | 58 |
+| 90d | 2026-10-03 | 2 | 69 | 2 | 24 | 12 | 64 |
+| last180d | 2026-07-05 | 2 | 69 | 2 | 24 | 12 | 64 |
+| 360d | 2026-01-06 | 2 | 69 | 2 | 24 | 15 | 64 |
+| last720d | 2025-01-11 | 3 | 80 | 2 | 33 | 21 | 75 |
 
 ## Improve this data
 
@@ -72,4 +73,4 @@ Install metadata for asciidoctorj lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:45Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:12Z._
